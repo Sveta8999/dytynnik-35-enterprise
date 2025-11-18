@@ -1,0 +1,49 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.9.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@apollo/client": "^3.8.8",
+    "@next/eslint-plugin-next": "^14.2.0",
+    "@react-three/drei": "^9.92.7",
+    "@react-three/fiber": "^8.15.12",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@types/three": "^0.159.0",
+    "autoprefixer": "^10.4.16",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.0.0",
+    "eslint": "^8.55.0",
+    "eslint-config-next": "14.2.0",
+    "framer-motion": "^10.16.15",
+    "graphql": "^16.8.1",
+    "lucide-react": "^0.294.0",
+    "maath": "^0.10.8",
+    "next": "14.2.0",
+    "next-auth": "^4.24.5",
+    "next-intl": "^3.3.2",
+    "postcss": "^8.4.32",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-intersection-observer": "^9.5.3",
+    "tailwind-merge": "^2.1.0",
+    "tailwindcss": "^3.3.6",
+    "three": "^0.159.0",
+    "typescript": "^5.3.2",
+    "string-width-cjs": "5.1.1"
+  },
+  "devDependencies": {
+    "@cloudflare/next-on-pages": "1.13.16",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.3.2"
+  }
+}

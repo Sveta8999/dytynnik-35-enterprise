@@ -1,0 +1,15 @@
+
+> web@0.1.0 dev /home/mate/Рабочий стол/213/dytynnik_web_site/35/apps/web
+> next dev
+
+  [1m[38;2;173;127;168m▲ Next.js 14.2.0[39m[22m
+  - Local:        http://localhost:3000
+
+ [32m[1m✓[22m[39m Starting...
+ [32m[1m✓[22m[39m Ready in 1364ms
+ [37m[1m○[22m[39m Compiling / ...
+ [32m[1m✓[22m[39m Compiled / in 3.9s (1189 modules)
+ GET / [32m200[39m in 4128ms
+ [32m[1m✓[22m[39m Compiled in 234ms (569 modules)
+ GET / [32m200[39m in 62ms
+[?25h
